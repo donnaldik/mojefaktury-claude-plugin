@@ -1,0 +1,11 @@
+{
+  "name": "mojefaktury",
+  "displayName": "MojeFaktúry.sk",
+  "version": "1.0.0",
+  "description": "Slovenská fakturácia v konverzácii: faktúry, zálohové faktúry, dobropisy, cenové ponuky, opakované faktúry, výdavky, párovanie platieb a súhrn DPH v MojeFaktúry.sk podľa slovenskej legislatívy.",
+  "author": {
+    "name": "NeoPixel s.r.o.",
+    "url": "https://mojefaktury.sk"
+  },
+  "privacyPolicyUrl": "https://mojefaktury.sk/ochrana-sukromia"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "mojefaktury",
+  "description": "Pluginy MojeFaktúry.sk pre Claude",
+  "owner": {
+    "name": "NeoPixel s.r.o."
+  },
+  "plugins": [
+    {
+      "name": "mojefaktury",
+      "source": "./mojefaktury",
+      "description": "Slovenská fakturácia v MojeFaktúry.sk - faktúry, dobropisy, ponuky, výdavky, platby a DPH"
+    }
+  ]
+}

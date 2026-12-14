@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mojefaktury": {
+      "type": "http",
+      "url": "https://mojefaktury.sk/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    name: Validate plugin and marketplace
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Claude Code CLI
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Validate marketplace manifest
+        run: claude plugin validate .
+      - name: Validate plugin manifest
+        run: claude plugin validate ./mojefaktury
+      - name: Check that every file linked from SKILL.md exists
+        run: |
+          cd mojefaktury/skills/mojefaktury
+          grep -o '](references/[^)]*)' SKILL.md | sed 's/](\(.*\))/\1/' | sort -u | while read f; do
+            test -f "$f" || { echo "Missing $f"; exit 1; }
+          done
